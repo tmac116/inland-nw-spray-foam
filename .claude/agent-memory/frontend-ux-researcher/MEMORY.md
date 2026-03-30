@@ -1,0 +1,1 @@
+- [Spray Foam Insulation Lead Gen — Spokane WA](project_spray_foam_spokane.md) — Lead gen arbitrage page for spray foam in Eastern WA; wizard form, trust signals, geo targets, aesthetic direction
